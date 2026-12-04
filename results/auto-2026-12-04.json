@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "edition_key": "auto-2026-12-04",
+  "request_id": "e3-r1-f3a4a2",
+  "edition_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-27T10:00:56-03:00",
+    "end": "2026-12-04T10:01:18-03:00"
+  },
+  "generated_at": "2026-12-04T13:01:18+00:00",
+  "run": {
+    "id": 47339468580,
+    "url": "https://github.com/igorbdm/motif-engine/actions/runs/47339468580"
+  },
+  "song_of_the_week": {
+    "artist": "BRONCHO",
+    "title": "Class Historian",
+    "album": "Just Enough Hip to Be Woman",
+    "image": "https://coverartarchive.org/release/3ca2b313-1292-49bc-a347-6f7d02b8d6e0/front-500",
+    "links": {
+      "spotify": "https://open.spotify.com/search/BRONCHO%20Class%20Historian",
+      "apple_music": "https://music.apple.com/us/album/class-historian/1771077746?i=1771077750",
+      "youtube_music": "https://music.youtube.com/search?q=BRONCHO+Class+Historian",
+      "tidal": "https://tidal.com/search?q=BRONCHO+Class+Historian"
+    },
+    "source": "manual"
+  },
+  "videos": [
+    {
+      "id": "J5vFMnMvW78",
+      "title": "Chanel Beads - Full Performance (Live on KEXP)",
+      "display_title": "Chanel Beads — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=J5vFMnMvW78",
+      "section": "live",
+      "genre": "indie",
+      "genres": [
+        "indie"
+      ],
+      "country": "US",
+      "views": 195021,
+      "published": "2026-12-02T16:00:37Z"
+    },
+    {
+      "id": "xJ_bscYABVY",
+      "title": "dälek - Full Performance (Live on KEXP)",
+      "display_title": "dälek — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=xJ_bscYABVY",
+      "section": "live",
+      "genre": "hip hop",
+      "genres": [
+        "hip hop",
+        "dark ambient",
+        "noise"
+      ],
+      "country": "US",
+      "views": 38722,
+      "published": "2026-11-30T16:00:06Z"
+    },
+    {
+      "id": "5E-yIjq2U-8",
+      "title": "Interpol: Tiny Desk Concert",
+      "display_title": "Interpol — Tiny Desk Concert",
+      "channel": "Tiny Desk",
+      "link": "https://www.youtube.com/watch?v=5E-yIjq2U-8",
+      "section": "live",
+      "genre": "indie rock",
+      "genres": [
+        "indie rock",
+        "post-punk",
+        "dream pop"
+      ],
+      "country": "US",
+      "views": 610382,
+      "published": "2026-12-03T10:00:33Z"
+    },
+    {
+      "id": "a2SZXL1at0I",
+      "title": "Kim Gordon: Tiny Desk Concert",
+      "display_title": "Kim Gordon — Tiny Desk Concert",
+      "channel": "Tiny Desk",
+      "link": "https://www.youtube.com/watch?v=a2SZXL1at0I",
+      "section": "live",
+      "genre": "experimental rock",
+      "genres": [
+        "experimental rock",
+        "noise rock",
+        "alternative rock"
+      ],
+      "country": "US",
+      "views": 223671,
+      "published": "2026-12-01T10:00:02Z"
+    },
+    {
+      "id": "R5GhYm4PgpM",
+      "title": "Colorblind on Audiotree Live (Full Session)",
+      "display_title": "Colorblind — Audiotree Live",
+      "channel": "Audiotree",
+      "link": "https://www.youtube.com/watch?v=R5GhYm4PgpM",
+      "section": "live",
+      "genre": "electronic",
+      "genres": [
+        "electronic"
+      ],
+      "country": "DK",
+      "views": 9286,
+      "published": "2026-12-02T18:00:06Z"
+    },
+    {
+      "id": "4ciTviUbrGM",
+      "title": "Andrew Bird: Live on KCRW",
+      "display_title": "Andrew Bird — Live on KCRW",
+      "channel": "KCRW",
+      "link": "https://www.youtube.com/watch?v=4ciTviUbrGM",
+      "section": "live",
+      "genre": "indie folk",
+      "genres": [
+        "indie folk",
+        "indie rock",
+        "folk rock"
+      ],
+      "country": "US",
+      "views": 8645,
+      "published": "2026-12-02T15:00:31Z"
+    },
+    {
+      "id": "rBRQZiLTtiY",
+      "title": "CULTURA LIVRE | PAPANGU | 28/11/2026",
+      "display_title": "PAPANGU — Cultura Livre",
+      "channel": "Cultura Livre",
+      "link": "https://www.youtube.com/watch?v=rBRQZiLTtiY",
+      "section": "live",
+      "genre": "avant-garde metal",
+      "genres": [
+        "avant-garde metal",
+        "progressive metal",
+        "progressive rock"
+      ],
+      "country": "BR",
+      "views": 13530,
+      "published": "2026-11-28T22:30:09Z"
+    },
+    {
+      "id": "o_qBRSeQd3o",
+      "title": "Dinosaur Jr.'s \"What's In My Bag?\" | Amoeba Music",
+      "display_title": "Dinosaur Jr. — What's In My Bag?",
+      "channel": "Amoeba Music",
+      "link": "https://www.youtube.com/watch?v=o_qBRSeQd3o",
+      "section": "extras",
+      "genre": null,
+      "genres": [],
+      "country": null,
+      "views": 228645,
+      "published": "2026-12-01T17:00:17Z"
+    },
+    {
+      "id": "VDlFP8pe41Y",
+      "title": "Tinashe Rates Polycules, Alter Egos, and Major Labels | Pitchfork",
+      "display_title": "Tinashe — Over/Under",
+      "channel": "Pitchfork",
+      "link": "https://www.youtube.com/watch?v=VDlFP8pe41Y",
+      "section": "extras",
+      "genre": null,
+      "genres": [],
+      "country": null,
+      "views": 40202,
+      "published": "2026-12-02T17:00:17Z"
+    },
+    {
+      "id": "jURQx2MPlS4",
+      "title": "King Buffalo Rig Rundown",
+      "display_title": "King Buffalo — Rig Rundown",
+      "channel": "Premier Guitar",
+      "link": "https://www.youtube.com/watch?v=jURQx2MPlS4",
+      "section": "extras",
+      "genre": null,
+      "genres": [],
+      "country": null,
+      "views": 24768,
+      "published": "2026-12-02T21:05:46Z"
+    }
+  ],
+  "warnings": []
+}

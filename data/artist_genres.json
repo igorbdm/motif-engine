@@ -1,5 +1,10 @@
 {
   "anaiis": "rnb",
+  "andrew bird": [
+    "indie folk",
+    "indie rock",
+    "folk rock"
+  ],
   "basajan": "psychedelic",
   "brìghde chaimbeul": "folk",
   "cardi b": "hip-hop",
@@ -13,6 +18,11 @@
   "clay street unit": "country",
   "cmat": "indie pop",
   "crossing i's dotting t's": "grunge",
+  "dälek": [
+    "hip hop",
+    "dark ambient",
+    "noise"
+  ],
   "downswing": "hardcore",
   "ella red": "pop",
   "fat joe": "hip-hop",
@@ -27,9 +37,19 @@
   "iguana death cult": "post-punk",
   "inoha": "indie rock",
   "inspirative": "post-rock",
+  "interpol": [
+    "indie rock",
+    "post-punk",
+    "dream pop"
+  ],
   "jonathan hultén": "indie rock",
   "joy oladokun": "singer-songwriter",
   "jungle": "electronic",
+  "kim gordon": [
+    "experimental rock",
+    "noise rock",
+    "alternative rock"
+  ],
   "maurício pereira": "mpb",
   "mike d": [
     "hip hop"
@@ -39,6 +59,11 @@
   "novulent": "shoegaze",
   "numeron": "metal",
   "osees": "garage rock",
+  "papangu": [
+    "avant-garde metal",
+    "progressive metal",
+    "progressive rock"
+  ],
   "patti smith": [
     "proto-punk",
     "art rock",
