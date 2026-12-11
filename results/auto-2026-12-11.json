@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "edition_key": "auto-2026-12-11",
+  "request_id": "e4-r1-55dbee",
+  "edition_date": "2026-12-11",
+  "window": {
+    "start": "2026-12-04T10:01:18-03:00",
+    "end": "2026-12-11T10:01:38-03:00"
+  },
+  "generated_at": "2026-12-11T13:01:38+00:00",
+  "run": {
+    "id": 48787674181,
+    "url": "https://github.com/igorbdm/motif-engine/actions/runs/48787674181"
+  },
+  "song_of_the_week": {
+    "artist": "Waxahatchee, MJ Lenderman",
+    "title": "Right Back to It",
+    "album": "Tigers Blood",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/95/97/dc9597a1-3479-f780-8c51-bfe91236fa09/0045778786060.png/500x500bb.jpg",
+    "links": {
+      "spotify": "https://open.spotify.com/search/Waxahatchee%2C%20MJ%20Lenderman%20Right%20Back%20to%20It",
+      "apple_music": "https://music.apple.com/search?term=Waxahatchee%2C+MJ+Lenderman+Right+Back+to+It",
+      "youtube_music": "https://music.youtube.com/search?q=Waxahatchee%2C+MJ+Lenderman+Right+Back+to+It",
+      "tidal": "https://tidal.com/search?q=Waxahatchee%2C+MJ+Lenderman+Right+Back+to+It"
+    },
+    "source": "manual"
+  },
+  "videos": [
+    {
+      "id": "N5xsxi9FO5s",
+      "title": "Messa - Full Performance (Live on KEXP)",
+      "display_title": "Messa — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=N5xsxi9FO5s",
+      "section": "live",
+      "genre": "doom metal",
+      "genres": [
+        "doom metal",
+        "dark ambient",
+        "alternative metal"
+      ],
+      "country": "IT",
+      "views": 75621,
+      "published": "2026-12-10T16:00:25Z"
+    },
+    {
+      "id": "cM-Ys-qeERo",
+      "title": "Sababa 5 - Full Performance (Live on KEXP)",
+      "display_title": "Sababa 5 — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=cM-Ys-qeERo",
+      "section": "live",
+      "genre": "anatolian rock",
+      "genres": [
+        "anatolian rock",
+        "oriental rock"
+      ],
+      "country": "FR",
+      "views": 45940,
+      "published": "2026-12-08T16:00:34Z"
+    },
+    {
+      "id": "MDcDXzkODBI",
+      "title": "The Animeros - Full Performance (Live on KEXP)",
+      "display_title": "The Animeros — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=MDcDXzkODBI",
+      "section": "live",
+      "genre": "latin alternative",
+      "genres": [
+        "latin alternative",
+        "latin rock"
+      ],
+      "country": "US",
+      "views": 29380,
+      "published": "2026-12-07T16:00:19Z"
+    },
+    {
+      "id": "ZlzHXgDY2mU",
+      "title": "Nick Hakim - Full Performance (Live on KEXP)",
+      "display_title": "Nick Hakim — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=ZlzHXgDY2mU",
+      "section": "live",
+      "genre": "psychedelic soul",
+      "genres": [
+        "psychedelic soul",
+        "indie soul",
+        "neo soul"
+      ],
+      "country": "US",
+      "views": 37564,
+      "published": "2026-12-04T16:00:37Z"
+    },
+    {
+      "id": "5-UCY71UzSM",
+      "title": "Olivia Dean: Tiny Desk Concert",
+      "display_title": "Olivia Dean — Tiny Desk Concert",
+      "channel": "Tiny Desk",
+      "link": "https://www.youtube.com/watch?v=5-UCY71UzSM",
+      "section": "live",
+      "genre": "pop soul",
+      "genres": [
+        "pop soul",
+        "neo soul"
+      ],
+      "country": "GB",
+      "views": 3548905,
+      "published": "2026-12-10T17:00:11Z"
+    },
+    {
+      "id": "kucLcpuwcY4",
+      "title": "Erykah Badu & The Alchemist: Tiny Desk Concert",
+      "display_title": "Erykah Badu & The Alchemist — Tiny Desk Concert",
+      "channel": "Tiny Desk",
+      "link": "https://www.youtube.com/watch?v=kucLcpuwcY4",
+      "section": "live",
+      "genre": "soul",
+      "genres": [
+        "soul",
+        "contemporary r&b",
+        "hip hop"
+      ],
+      "country": "US",
+      "views": 1705903,
+      "published": "2026-12-07T10:00:36Z"
+    },
+    {
+      "id": "Uf0QLCMkgPQ",
+      "title": "Genesis Owusu: Live on KCRW",
+      "display_title": "Genesis Owusu — Live on KCRW",
+      "channel": "KCRW",
+      "link": "https://www.youtube.com/watch?v=Uf0QLCMkgPQ",
+      "section": "live",
+      "genre": "hip hop",
+      "genres": [
+        "hip hop",
+        "alternative r&b",
+        "synth-pop"
+      ],
+      "country": "AU",
+      "views": 2049,
+      "published": "2026-12-09T15:00:02Z"
+    },
+    {
+      "id": "q5ap1-SQa2Q",
+      "title": "CULTURA LIVRE | JULIANA LINHARES | 05/12/2026",
+      "display_title": "JULIANA LINHARES — Cultura Livre",
+      "channel": "Cultura Livre",
+      "link": "https://www.youtube.com/watch?v=q5ap1-SQa2Q",
+      "section": "live",
+      "genre": "latin",
+      "genres": [
+        "latin"
+      ],
+      "country": "BR",
+      "views": 716,
+      "published": "2026-12-10T21:41:55Z"
+    },
+    {
+      "id": "Z6nJXUBbb8g",
+      "title": "Elder's \"What's In My Bag?\" | Amoeba Music",
+      "display_title": "Elder — What's In My Bag?",
+      "channel": "Amoeba Music",
+      "link": "https://www.youtube.com/watch?v=Z6nJXUBbb8g",
+      "section": "extras",
+      "genre": null,
+      "genres": [],
+      "country": null,
+      "views": 93457,
+      "published": "2026-12-07T17:00:13Z"
+    },
+    {
+      "id": "McO1Fmuljgc",
+      "title": "L.A. Witch Rig Rundown with Sade Sanchez",
+      "display_title": "L.A. Witch — Rig Rundown",
+      "channel": "Premier Guitar",
+      "link": "https://www.youtube.com/watch?v=McO1Fmuljgc",
+      "section": "extras",
+      "genre": null,
+      "genres": [],
+      "country": null,
+      "views": 23838,
+      "published": "2026-12-09T18:01:11Z"
+    }
+  ],
+  "warnings": []
+}

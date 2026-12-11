@@ -25,7 +25,17 @@
   ],
   "downswing": "hardcore",
   "ella red": "pop",
+  "erykah badu & the alchemist": [
+    "soul",
+    "contemporary r&b",
+    "hip hop"
+  ],
   "fat joe": "hip-hop",
+  "genesis owusu": [
+    "hip hop",
+    "alternative r&b",
+    "synth-pop"
+  ],
   "getúlio abelha": "art pop",
   "gillian welch & david rawlings": "alt-country",
   "hariguem zaboy": "shoegaze",
@@ -51,13 +61,27 @@
     "alternative rock"
   ],
   "maurício pereira": "mpb",
+  "messa": [
+    "doom metal",
+    "dark ambient",
+    "alternative metal"
+  ],
   "mike d": [
     "hip hop"
   ],
   "motifs": "dream pop",
+  "nick hakim": [
+    "psychedelic soul",
+    "indie soul",
+    "neo soul"
+  ],
   "nigeria futebol clube": "free jazz",
   "novulent": "shoegaze",
   "numeron": "metal",
+  "olivia dean": [
+    "pop soul",
+    "neo soul"
+  ],
   "osees": "garage rock",
   "papangu": [
     "avant-garde metal",
@@ -73,6 +97,10 @@
   "peter bjorn and john": "indie",
   "robyn": "pop",
   "russian circles": "post-rock",
+  "sababa 5": [
+    "anatolian rock",
+    "oriental rock"
+  ],
   "shabazz palaces": "hip-hop",
   "slift": [
     "space rock",
@@ -82,6 +110,10 @@
   "slowwves": "shoegaze",
   "sub:shaman": "math rock",
   "sweeping promises": "post-punk",
+  "the animeros": [
+    "latin alternative",
+    "latin rock"
+  ],
   "the panturas": "surf rock",
   "this is lorelei": "indie pop",
   "tontrakul": "thai indie",
