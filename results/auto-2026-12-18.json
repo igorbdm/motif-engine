@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "edition_key": "auto-2026-12-18",
+  "request_id": "e5-r1-623620",
+  "edition_date": "2026-12-18",
+  "window": {
+    "start": "2026-12-11T10:01:38-03:00",
+    "end": "2026-12-18T10:02:26-03:00"
+  },
+  "generated_at": "2026-12-18T13:02:26+00:00",
+  "run": {
+    "id": 50300366411,
+    "url": "https://github.com/igorbdm/motif-engine/actions/runs/50300366411"
+  },
+  "song_of_the_week": {
+    "artist": "Kevin Morby",
+    "title": "100,000",
+    "album": "Little Wide Open",
+    "image": "https://coverartarchive.org/release/290ea3d8-1fda-4a16-b878-8606382e7664/front-500",
+    "links": {
+      "spotify": "https://open.spotify.com/search/Kevin%20Morby%20100%2C000",
+      "apple_music": "https://music.apple.com/us/album/100-000/1870715298?i=1870716030",
+      "youtube_music": "https://music.youtube.com/search?q=Kevin+Morby+100%2C000",
+      "tidal": "https://tidal.com/search?q=Kevin+Morby+100%2C000"
+    },
+    "source": "draw"
+  },
+  "videos": [
+    {
+      "id": "i8ESrxjhcIs",
+      "title": "Blackbraid - Full Performance (Live on KEXP)",
+      "display_title": "Blackbraid — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=i8ESrxjhcIs",
+      "section": "live",
+      "genre": "rock",
+      "genres": [
+        "rock"
+      ],
+      "country": null,
+      "views": 39141,
+      "published": "2026-12-17T16:00:12Z"
+    },
+    {
+      "id": "yvr52_QhBeQ",
+      "title": "Kelsey Lu - Full Performance (Live on KEXP)",
+      "display_title": "Kelsey Lu — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=yvr52_QhBeQ",
+      "section": "live",
+      "genre": "indie",
+      "genres": [
+        "indie"
+      ],
+      "country": null,
+      "views": 29341,
+      "published": "2026-12-15T16:00:29Z"
+    },
+    {
+      "id": "uWdjhz7oIZs",
+      "title": "Fruit Bats - Full Performance (Live on KEXP)",
+      "display_title": "Fruit Bats — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=uWdjhz7oIZs",
+      "section": "live",
+      "genre": "country",
+      "genres": [
+        "country"
+      ],
+      "country": null,
+      "views": 36384,
+      "published": "2026-12-14T16:00:30Z"
+    },
+    {
+      "id": "PgKpiGBrWHc",
+      "title": "Grace Cummings - Full Performance (Live on KEXP)",
+      "display_title": "Grace Cummings — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=PgKpiGBrWHc",
+      "section": "live",
+      "genre": "indie",
+      "genres": [
+        "indie"
+      ],
+      "country": null,
+      "views": 86235,
+      "published": "2026-12-11T16:00:15Z"
+    },
+    {
+      "id": "UTS64O3LIAM",
+      "title": "Larry June: Tiny Desk Concert",
+      "display_title": "Larry June — Tiny Desk Concert",
+      "channel": "Tiny Desk",
+      "link": "https://www.youtube.com/watch?v=UTS64O3LIAM",
+      "section": "live",
+      "genre": "hip hop",
+      "genres": [
+        "hip hop"
+      ],
+      "country": null,
+      "views": 504913,
+      "published": "2026-12-16T10:00:19Z"
+    },
+    {
+      "id": "s39tSo5bteQ",
+      "title": "Zeruel on Audiotree Live (Full Session)",
+      "display_title": "Zeruel — Audiotree Live",
+      "channel": "Audiotree",
+      "link": "https://www.youtube.com/watch?v=s39tSo5bteQ",
+      "section": "live",
+      "genre": "indie",
+      "genres": [
+        "indie"
+      ],
+      "country": null,
+      "views": 2174,
+      "published": "2026-12-17T18:00:09Z"
+    },
+    {
+      "id": "uPlC5qoKrgA",
+      "title": "zouz on Audiotree Live (Full Session)",
+      "display_title": "zouz — Audiotree Live",
+      "channel": "Audiotree",
+      "link": "https://www.youtube.com/watch?v=uPlC5qoKrgA",
+      "section": "live",
+      "genre": "indie",
+      "genres": [
+        "indie"
+      ],
+      "country": null,
+      "views": 14375,
+      "published": "2026-12-14T18:00:11Z"
+    },
+    {
+      "id": "jvlB8qgE_aw",
+      "title": "Bonobo: Live on KCRW",
+      "display_title": "Bonobo — Live on KCRW",
+      "channel": "KCRW",
+      "link": "https://www.youtube.com/watch?v=jvlB8qgE_aw",
+      "section": "live",
+      "genre": "electronic",
+      "genres": [
+        "electronic"
+      ],
+      "country": null,
+      "views": 18957,
+      "published": "2026-12-16T15:00:09Z"
+    },
+    {
+      "id": "ovgA0DuHZR4",
+      "title": "CULTURA LIVRE | TORI | 12/12/2026",
+      "display_title": "TORI — Cultura Livre",
+      "channel": "Cultura Livre",
+      "link": "https://www.youtube.com/watch?v=ovgA0DuHZR4",
+      "section": "live",
+      "genre": "latin",
+      "genres": [
+        "latin"
+      ],
+      "country": null,
+      "views": 7403,
+      "published": "2026-12-12T22:30:08Z"
+    },
+    {
+      "id": "ilIh80il_sk",
+      "title": "Sheryl Crow's \"What's In My Bag?\" | Amoeba Music",
+      "display_title": "Sheryl Crow — What's In My Bag?",
+      "channel": "Amoeba Music",
+      "link": "https://www.youtube.com/watch?v=ilIh80il_sk",
+      "section": "extras",
+      "genre": null,
+      "genres": [],
+      "country": null,
+      "views": 130143,
+      "published": "2026-12-14T17:12:38Z"
+    }
+  ],
+  "warnings": []
+}
