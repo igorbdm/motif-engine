@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "edition_key": "auto-2026-12-25",
+  "request_id": "e6-r1-9e6c5f",
+  "edition_date": "2026-12-25",
+  "window": {
+    "start": "2026-12-18T10:02:26-03:00",
+    "end": "2026-12-25T10:02:47-03:00"
+  },
+  "generated_at": "2026-12-25T13:02:47+00:00",
+  "run": {
+    "id": 51788893176,
+    "url": "https://github.com/igorbdm/motif-engine/actions/runs/51788893176"
+  },
+  "song_of_the_week": {
+    "artist": "Shinichi Atobe",
+    "title": "Lake 2",
+    "album": "Yes",
+    "image": "https://coverartarchive.org/release/de09e589-6c66-420e-ade8-f04b49c1dfc2/front-500",
+    "links": {
+      "spotify": "https://open.spotify.com/search/Shinichi%20Atobe%20Lake%202",
+      "apple_music": "https://music.apple.com/us/album/lake-2/1523111512?i=1523111514",
+      "youtube_music": "https://music.youtube.com/watch?v=38r-F6iU-Ng",
+      "tidal": "https://tidal.com/search?q=Shinichi+Atobe+Lake+2"
+    },
+    "source": "draw"
+  },
+  "videos": [
+    {
+      "id": "FMIhm8c8ttY",
+      "title": "Sunset Rollercoaster - Full Performance (Live on KEXP)",
+      "display_title": "Sunset Rollercoaster — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=FMIhm8c8ttY",
+      "section": "live",
+      "genre": "indie",
+      "genres": [
+        "indie"
+      ],
+      "country": null,
+      "views": 106400,
+      "published": "2026-12-22T16:00:30Z"
+    },
+    {
+      "id": "OZ5TcsdxgWw",
+      "title": "Resavoir - Full Performance (Live on KEXP)",
+      "display_title": "Resavoir — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=OZ5TcsdxgWw",
+      "section": "live",
+      "genre": "jazz",
+      "genres": [
+        "jazz"
+      ],
+      "country": "US",
+      "views": 28947,
+      "published": "2026-12-21T16:00:05Z"
+    },
+    {
+      "id": "-CMUH3wIzqE",
+      "title": "Twin Temple - Full Performance (Live on KEXP)",
+      "display_title": "Twin Temple — Live on KEXP",
+      "channel": "KEXP",
+      "link": "https://www.youtube.com/watch?v=-CMUH3wIzqE",
+      "section": "live",
+      "genre": "rock and roll",
+      "genres": [
+        "rock and roll"
+      ],
+      "country": "US",
+      "views": 81730,
+      "published": "2026-12-18T16:00:33Z"
+    },
+    {
+      "id": "4CFWA1EE4y4",
+      "title": "The Womack Sisters: Live on KCRW",
+      "display_title": "The Womack Sisters — Live on KCRW",
+      "channel": "KCRW",
+      "link": "https://www.youtube.com/watch?v=4CFWA1EE4y4",
+      "section": "live",
+      "genre": "contemporary r&b",
+      "genres": [
+        "contemporary r&b",
+        "retro-soul"
+      ],
+      "country": "US",
+      "views": 21537,
+      "published": "2026-12-23T15:00:20Z"
+    },
+    {
+      "id": "oRhBvs5ePdQ",
+      "title": "CULTURA LIVRE | CACO/CONCHA | 19/12/2026",
+      "display_title": "CACO/CONCHA — Cultura Livre",
+      "channel": "Cultura Livre",
+      "link": "https://www.youtube.com/watch?v=oRhBvs5ePdQ",
+      "section": "live",
+      "genre": "pop",
+      "genres": [
+        "pop"
+      ],
+      "country": "BR",
+      "views": 4780,
+      "published": "2026-12-19T22:30:10Z"
+    }
+  ],
+  "warnings": []
+}
